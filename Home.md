@@ -16,5 +16,17 @@
 ./get_data.sh
 ```
 ## Dataset structure
-
+```
++-- dataset
+|   +-- camera
+|   |   +-- 2016-04-21--14-48-08
+|   |   ...
+|   +-- log
+|   |   +-- 2016-04-21--14-48-08
+|   |   ...
+```
 ## Requirements
+1. anaconda
+1. tensorflow-0.9
+1. keras-1.0.6
+1. cv2
