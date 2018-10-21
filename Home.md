@@ -15,3 +15,6 @@
 ```
 ./get_data.sh
 ```
+## Dataset structure
+
+## Requirements
