@@ -7,7 +7,7 @@
 ## Examples
 このデータセットを使用する方法を示すために、2つの機械学習実験を行います。
 [Training a steering angle predictor](https://github.com/commaai/research/blob/master/SelfSteering.md)
-![](https://github.com/commaai/research/raw/master/images/selfsteer.gif)
+[Training a generative image model](https://github.com/commaai/research/blob/master/DriveSim.md)  
 [Training a generative image model](https://github.com/commaai/research/raw/master/images/drive_simulator.gif)
 
 ## Downloading the dataset
